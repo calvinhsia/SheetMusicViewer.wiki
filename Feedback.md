@@ -22,20 +22,6 @@ This is the best place for:
 
 ---
 
-## 📝 Anonymous Feedback Form
-
-If you prefer not to sign in, you can submit feedback anonymously:
-
-👉 *(Insert your form link here once created)*
-
-Use this for:
-- Quick comments  
-- Private suggestions  
-- Reporting issues without logging in  
-
-No email or login required.
-
----
 
 ## 🛠️ What to Include (Optional)
 
